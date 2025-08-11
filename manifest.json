@@ -1,0 +1,13 @@
+{
+  "name": "onepiece-expanded",
+  "title": "One Piece Expanded System",
+  "description": "A homebrew One Piece game system for Foundry VTT.",
+  "version": "0.3.0",
+  "author": "Noah",
+  "minimumCoreVersion": "10",
+  "compatibleCoreVersion": "10",
+  "manifest": "https://raw.githubusercontent.com/dorkonamission/onepiece-foundry-system/main/manifest.json",
+  "download": "https://github.com/dorkonamission/onepiece-foundry-system/releases/download/v0.3/onepiece-system-expanded-v0.3.zip",
+  "downloadSignature": "",
+  "url": "https://github.com/dorkonamission/onepiece-foundry-system"
+}
